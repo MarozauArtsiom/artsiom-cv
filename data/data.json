@@ -1,0 +1,125 @@
+{
+  "personal": {
+    "name": "Artsiom Marozau",
+    "title": "Senior Frontend Engineer",
+    "summary": "Passionate frontend engineer with extensive experience building scalable web applications. Specializing in React ecosystem, TypeScript, and modern web technologies. Active speaker and technical writer.",
+    "email": "artsiom@example.com",
+    "linkedin": "https://linkedin.com/in/artsiom-marozau",
+    "github": "https://github.com/artsiom-marozau",
+    "cvPdfPath": "/assets/cv.pdf"
+  },
+  "techStack": [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Node.js",
+    "JavaScript",
+    "GraphQL",
+    "REST API",
+    "Git",
+    "CI/CD",
+    "Docker"
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "role": "Senior Frontend Engineer",
+      "startDate": "2023-06",
+      "endDate": null,
+      "description": "Leading frontend architecture for a high-traffic SaaS platform serving 500k+ users.",
+      "achievements": [
+        "Architected migration from legacy jQuery codebase to React 19 with zero downtime",
+        "Reduced bundle size by 40% through code splitting and lazy loading strategies",
+        "Mentored a team of 5 junior developers through code reviews and pair programming"
+      ]
+    },
+    {
+      "company": "TechStart Inc.",
+      "role": "Frontend Engineer",
+      "startDate": "2021-01",
+      "endDate": "2023-05",
+      "description": "Built customer-facing dashboards and internal tools for a fintech startup.",
+      "achievements": [
+        "Developed a real-time analytics dashboard using React, D3.js, and WebSockets",
+        "Implemented a design system used across 3 product teams",
+        "Improved Core Web Vitals scores by 60% through performance optimization"
+      ]
+    },
+    {
+      "company": "WebAgency",
+      "role": "Junior Developer",
+      "startDate": "2019-03",
+      "endDate": "2020-12",
+      "description": "Delivered responsive websites and web apps for diverse clients.",
+      "achievements": [
+        "Built 15+ client websites using React and Next.js",
+        "Introduced automated testing practices, increasing code coverage to 80%"
+      ]
+    }
+  ],
+  "speeches": [
+    {
+      "id": "react-conf-2026",
+      "title": "Scaling React Applications at Enterprise Level",
+      "event": "React Conf 2026",
+      "date": "2026-03-01",
+      "description": "A deep dive into architectural patterns for scaling React applications to serve millions of users, covering micro-frontends, state management strategies, and performance budgets.",
+      "slidesPath": "/assets/slides/react-conf-2026.pdf",
+      "relatedLinks": [
+        { "label": "GitHub Demo Repo", "url": "https://github.com/artsiom-marozau/react-scale-demo" },
+        { "label": "Related Article", "url": "https://medium.com/@artsiom/scaling-react" }
+      ]
+    },
+    {
+      "id": "frontend-meetup-2025",
+      "title": "TypeScript Patterns You Wish You Knew Earlier",
+      "event": "Frontend Meetup Minsk",
+      "date": "2025-09-15",
+      "description": "Practical TypeScript patterns that improve developer experience and catch bugs at compile time, including branded types, discriminated unions, and type-safe API clients.",
+      "slidesPath": "/assets/slides/typescript-patterns-2025.pdf"
+    },
+    {
+      "id": "devfest-2024",
+      "title": "The Art of Component Design",
+      "event": "DevFest 2024",
+      "date": "2024-11-20",
+      "description": "Principles of building reusable, composable UI components that stand the test of time. Covers compound components, render props evolution, and headless UI patterns.",
+      "relatedLinks": [
+        { "label": "Companion Blog Post", "url": "https://dev.to/artsiom/component-design" }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Understanding React Server Components in 2026",
+      "summary": "A comprehensive guide to React Server Components, covering when to use them, performance implications, and migration strategies from traditional client-side rendering.",
+      "date": "2026-01-10",
+      "url": "https://medium.com/@artsiom/react-server-components-2026"
+    },
+    {
+      "title": "Building Type-Safe APIs with TypeScript and Zod",
+      "summary": "How to leverage Zod schemas for runtime validation that stays in sync with your TypeScript types, eliminating an entire class of bugs.",
+      "date": "2025-08-22",
+      "url": "https://dev.to/artsiom/type-safe-apis-zod"
+    },
+    {
+      "title": "Performance Budgets: A Practical Guide",
+      "summary": "Setting up and enforcing performance budgets in your CI/CD pipeline to prevent performance regressions before they reach production.",
+      "date": "2025-03-14",
+      "url": "https://medium.com/@artsiom/performance-budgets"
+    }
+  ],
+  "speakerKit": {
+    "shortBio": "Artsiom Marozau is a Senior Frontend Engineer specializing in React and TypeScript. He speaks about frontend architecture, performance, and developer experience at conferences and meetups.",
+    "longBio": "Artsiom Marozau is a Senior Frontend Engineer with over 6 years of experience building scalable web applications. Currently leading frontend architecture at Acme Corp, he specializes in the React ecosystem, TypeScript, and modern web technologies. Artsiom is passionate about sharing knowledge through public speaking and technical writing. He has spoken at conferences including React Conf and DevFest, covering topics such as enterprise-scale React architecture, advanced TypeScript patterns, and component design principles. When not coding, he contributes to open-source projects and mentors aspiring developers.",
+    "headshotPath": "/assets/headshot.jpg",
+    "topics": [
+      "Frontend Architecture",
+      "React Performance",
+      "TypeScript Patterns",
+      "Component Design",
+      "Developer Experience",
+      "Micro-Frontends"
+    ]
+  }
+}
