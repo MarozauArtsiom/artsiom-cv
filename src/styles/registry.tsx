@@ -2,8 +2,19 @@
 
 import React, { useState } from "react";
 import { useServerInsertedHTML } from "next/navigation";
-import { ServerStyleSheet, StyleSheetManager, ThemeProvider } from "styled-components";
-import { theme } from "./theme";
+import {
+  ServerStyleSheet,
+  StyleSheetManager,
+  ThemeProvider,
+} from "styled-components";
+import { createTheme } from "./theme";
+import { ThemeModeProvider, useThemeMode } from "@/lib/ThemeContext";
+
+function ThemedContent({ children }: { children: React.ReactNode }) {
+  const { mode } = useThemeMode();
+  const activeTheme = createTheme(mode);
+  return <ThemeProvider theme={activeTheme}>{children}</ThemeProvider>;
+}
 
 export default function StyledComponentsRegistry({
   children,
@@ -18,13 +29,19 @@ export default function StyledComponentsRegistry({
     return <>{styles}</>;
   });
 
+  const inner = (
+    <ThemeModeProvider>
+      <ThemedContent>{children}</ThemedContent>
+    </ThemeModeProvider>
+  );
+
   if (typeof window !== "undefined") {
-    return <ThemeProvider theme={theme}>{children}</ThemeProvider>;
+    return inner;
   }
 
   return (
     <StyleSheetManager sheet={styledComponentsStyleSheet.instance}>
-      <ThemeProvider theme={theme}>{children}</ThemeProvider>
+      {inner}
     </StyleSheetManager>
   );
 }

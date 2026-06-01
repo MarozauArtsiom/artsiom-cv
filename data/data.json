@@ -1,125 +1,156 @@
 {
   "personal": {
     "name": "Artsiom Marozau",
-    "title": "Senior Frontend Engineer",
-    "summary": "Passionate frontend engineer with extensive experience building scalable web applications. Specializing in React ecosystem, TypeScript, and modern web technologies. Active speaker and technical writer.",
-    "email": "artsiom@example.com",
-    "linkedin": "https://linkedin.com/in/artsiom-marozau",
-    "github": "https://github.com/artsiom-marozau",
+    "title": "Software Engineering Team Leader & Delivery Manager",
+    "summary": "Engineering leader with 12 years at EPAM Systems, managing teams since 2020. Focused on delivery excellence, AI integration, and scaling frontend architectures across enterprise products. Combining hands-on technical expertise in React/TypeScript with people management for 55+ engineers.",
+    "linkedin": "https://www.linkedin.com/in/artsiom-marozau",
+    "github": "https://github.com/MarozauArtsiom",
     "cvPdfPath": "/assets/cv.pdf"
   },
   "techStack": [
-    "React",
+    "AI/LLM Integration",
     "TypeScript",
+    "React",
     "Next.js",
+    "Angular",
     "Node.js",
-    "JavaScript",
-    "GraphQL",
-    "REST API",
-    "Git",
+    "AWS",
+    "GCP",
+    "Playwright",
+    "D3.js",
     "CI/CD",
-    "Docker"
+    "Storybook"
   ],
   "experience": [
     {
-      "company": "Acme Corp",
-      "role": "Senior Frontend Engineer",
-      "startDate": "2023-06",
+      "company": "EPAM Systems",
+      "role": "Team Leader / Delivery Manager",
+      "startDate": "2022-10",
       "endDate": null,
-      "description": "Leading frontend architecture for a high-traffic SaaS platform serving 500k+ users.",
+      "description": "Leading engineering teams and managing delivery on enterprise-scale products in advertising and HR domains. Resource manager overseeing 55+ engineers, driving AI adoption and engineering excellence.",
       "achievements": [
-        "Architected migration from legacy jQuery codebase to React 19 with zero downtime",
-        "Reduced bundle size by 40% through code splitting and lazy loading strategies",
-        "Mentored a team of 5 junior developers through code reviews and pair programming"
+        "Delivery management on a billion-dollar advertising product — planning, stakeholder alignment, demos, and capacity metrics",
+        "Integrated AI-powered features to automate user workflows and improve customer satisfaction",
+        "Trained and supported teams on AI-assisted development with GitHub Copilot",
+        "Drove modular architecture migration, cutting release cycles from 2 months to 2 weeks",
+        "Reduced CI pipeline time by 50% through parallel build optimization",
+        "Established e2e testing workflows with Playwright and set up DOR/DOD practices",
+        "Improved UX collaboration process, saving ~20 person-hours/month",
+        "Interviewed, onboarded, and scaled teams across multiple project streams"
       ]
     },
     {
-      "company": "TechStart Inc.",
-      "role": "Frontend Engineer",
-      "startDate": "2021-01",
-      "endDate": "2023-05",
-      "description": "Built customer-facing dashboards and internal tools for a fintech startup.",
+      "company": "EPAM Systems",
+      "role": "Lead Software Engineer",
+      "startDate": "2020-12",
+      "endDate": "2022-10",
+      "description": "Technical lead on projects in logistics and HR domains, managing frontend teams of 5–30+ developers. Drove architectural decisions, AI tooling adoption, and team growth.",
       "achievements": [
-        "Developed a real-time analytics dashboard using React, D3.js, and WebSockets",
-        "Implemented a design system used across 3 product teams",
-        "Improved Core Web Vitals scores by 60% through performance optimization"
+        "Introduced AI assistance tools into application workflows",
+        "Led TypeScript migrations and established unit testing practices across projects",
+        "Implemented SSO rollout strategy and a load balancer for traffic splitting between legacy and new systems",
+        "Created learning programs that reduced PR approval time by 60%",
+        "Staffed frontend teams and conducted hiring interviews for multiple projects"
       ]
     },
     {
-      "company": "WebAgency",
-      "role": "Junior Developer",
-      "startDate": "2019-03",
+      "company": "EPAM Systems",
+      "role": "Senior Software Engineer",
+      "startDate": "2018-01",
       "endDate": "2020-12",
-      "description": "Delivered responsive websites and web apps for diverse clients.",
+      "description": "Senior frontend developer on HR domain products, driving technical improvements, third-party integrations, and R&D training programs.",
       "achievements": [
-        "Built 15+ client websites using React and Next.js",
-        "Introduced automated testing practices, increasing code coverage to 80%"
+        "Led implementation of performance optimizations and third-party integrations",
+        "Conducted 30+ technical interviews for hiring and project staffing",
+        "Introduced pair programming practices, reducing development time by 5%",
+        "Ran R&D training programs — 40+ candidates secured job offers over 3 years"
+      ]
+    },
+    {
+      "company": "EPAM Systems",
+      "role": "Software Engineer",
+      "startDate": "2014-04",
+      "endDate": "2018-01",
+      "description": "Frontend developer on Oil & Gas domain projects with complex data visualization, plus .NET maintenance engineering.",
+      "achievements": [
+        "Built data visualization interfaces using AngularJS, RxJS, and D3.js",
+        "Key developer handling cross-team communication and technical consulting",
+        "Mentored junior developers and conducted frontend training courses"
       ]
     }
   ],
   "speeches": [
     {
-      "id": "react-conf-2026",
-      "title": "Scaling React Applications at Enterprise Level",
-      "event": "React Conf 2026",
-      "date": "2026-03-01",
-      "description": "A deep dive into architectural patterns for scaling React applications to serve millions of users, covering micro-frontends, state management strategies, and performance budgets.",
-      "slidesPath": "/assets/slides/react-conf-2026.pdf",
+      "id": "krakow-meetup-5",
+      "title": "One-Man Army: Launching Your MVP with an AI Co-founder",
+      "event": "Krakow Meetup #5",
+      "eventLink": "https://wearecommunity.io/events/krakow-meetup-5/agenda",
+      "date": "2026-03-05",
+      "description": "In the age of AI, a single person can achieve what used to require a full startup team. This talk covers the essential AI toolset you need to automate the heavy lifting and ship high-quality products without the overhead of a traditional team.",
       "relatedLinks": [
-        { "label": "GitHub Demo Repo", "url": "https://github.com/artsiom-marozau/react-scale-demo" },
-        { "label": "Related Article", "url": "https://medium.com/@artsiom/scaling-react" }
+        { "label": "Presentation Materials", "url": "https://drive.google.com/drive/folders/1gMFprFchRd1OcaIxFYIQZd3-EmRmgf-L?usp=sharing", "type": "presentation" },
+        { "label": "Stop Treating Your AI Agents Like Amnesiacs: The Ultimate Guide to Context Engineering", "url": "https://medium.com/p/c52e4ee8ecd4", "type": "article" }
       ]
     },
     {
-      "id": "frontend-meetup-2025",
-      "title": "TypeScript Patterns You Wish You Knew Earlier",
-      "event": "Frontend Meetup Minsk",
-      "date": "2025-09-15",
-      "description": "Practical TypeScript patterns that improve developer experience and catch bugs at compile time, including branded types, discriminated unions, and type-safe API clients.",
-      "slidesPath": "/assets/slides/typescript-patterns-2025.pdf"
+      "id": "dmg-book-club-skills-powered-org",
+      "title": "DMG Book Club: \"The Skills-Powered Organization\" (2024) by Ravin Jesuthasan and Tanuj Kapilashrami",
+      "event": "DMG Book Club",
+      "eventLink": "https://wearecommunity.io/events/dmg-booking-club/talks/89411",
+      "date": "2025-02-01",
+      "description": "First session of the DMG Book Club, diving into the key ideas from \"The Skills-Powered Organization\" (2024). The book explores how organizations can move beyond traditional job structures and build more adaptive, resilient systems centered around skills. During the session, we discussed the main concepts and takeaways, shared how these ideas apply to project and delivery management, and heard perspectives from our community members.",
+      "labels": ["Private Event"]
     },
     {
-      "id": "devfest-2024",
-      "title": "The Art of Component Design",
-      "event": "DevFest 2024",
-      "date": "2024-11-20",
-      "description": "Principles of building reusable, composable UI components that stand the test of time. Covers compound components, render props evolution, and headless UI patterns.",
-      "relatedLinks": [
-        { "label": "Companion Blog Post", "url": "https://dev.to/artsiom/component-design" }
-      ]
+      "id": "borderless-js-chatbots",
+      "title": "Unlocking the Power of Chatbots: Transform Your Application for a Better User Experience",
+      "event": "BORDERLESS JS Conference",
+      "eventLink": "https://wearecommunity.io/events/borderless-js-conference/talks/79257",
+      "date": "2024-10-10",
+      "description": "Ready to take your app to the next level? A deep dive into the world of chatbots, uncovering the secrets to building intelligent, responsive, and user-friendly bots. Discovering the top solutions and exploring the strategies that will turn your chatbot from just a tool into a game-changer for your users."
     }
   ],
   "articles": [
     {
-      "title": "Understanding React Server Components in 2026",
-      "summary": "A comprehensive guide to React Server Components, covering when to use them, performance implications, and migration strategies from traditional client-side rendering.",
-      "date": "2026-01-10",
-      "url": "https://medium.com/@artsiom/react-server-components-2026"
+      "id": "context-engineering-ai-agents",
+      "title": "Stop Treating Your AI Agents Like Amnesiacs: The Ultimate Guide to Context Engineering",
+      "summary": "A deep dive into context engineering for AI agents — how to structure, persist, and optimize context so your AI tools deliver consistently high-quality results instead of starting from scratch every time.",
+      "date": "2026-03-05",
+      "url": "https://medium.com/@kartaplyany_smoothie/stop-treating-your-ai-agents-like-amnesiacs-the-ultimate-guide-to-context-engineering-c52e4ee8ecd4"
     },
     {
-      "title": "Building Type-Safe APIs with TypeScript and Zod",
-      "summary": "How to leverage Zod schemas for runtime validation that stays in sync with your TypeScript types, eliminating an entire class of bugs.",
-      "date": "2025-08-22",
-      "url": "https://dev.to/artsiom/type-safe-apis-zod"
+      "id": "smart-controllers-nestjs",
+      "title": "Embracing \"Smart\" Controllers in NestJS",
+      "summary": "Rethinking the traditional thin-controller approach in NestJS by embracing controllers that own more logic, leading to cleaner architecture and better developer experience.",
+      "date": "2025-12-01",
+      "url": "https://medium.com/@kartaplyany_smoothie/embracing-smart-controllers-in-nestjs-e37814bedb75"
     },
     {
-      "title": "Performance Budgets: A Practical Guide",
-      "summary": "Setting up and enforcing performance budgets in your CI/CD pipeline to prevent performance regressions before they reach production.",
-      "date": "2025-03-14",
-      "url": "https://medium.com/@artsiom/performance-budgets"
+      "id": "first-javascript-job-2024",
+      "title": "How to Find Your First JavaScript Job in 2024",
+      "summary": "Practical advice and actionable strategies for landing your first role as a JavaScript developer in a competitive job market.",
+      "date": "2024-03-11",
+      "url": "https://medium.com/@kartaplyany_smoothie/how-to-find-your-first-javascript-job-in-2024-1299d9892bc6"
+    },
+    {
+      "id": "chatgpt-hacks-javascript",
+      "title": "My ChatGPT Hacks as JavaScript Developer",
+      "summary": "A collection of practical ChatGPT usage patterns and prompts that boost productivity for JavaScript developers in their daily workflow.",
+      "date": "2024-03-05",
+      "url": "https://medium.com/@kartaplyany_smoothie/my-chatgpt-hacks-as-javascript-developer-231069b77b14"
     }
   ],
   "speakerKit": {
-    "shortBio": "Artsiom Marozau is a Senior Frontend Engineer specializing in React and TypeScript. He speaks about frontend architecture, performance, and developer experience at conferences and meetups.",
-    "longBio": "Artsiom Marozau is a Senior Frontend Engineer with over 6 years of experience building scalable web applications. Currently leading frontend architecture at Acme Corp, he specializes in the React ecosystem, TypeScript, and modern web technologies. Artsiom is passionate about sharing knowledge through public speaking and technical writing. He has spoken at conferences including React Conf and DevFest, covering topics such as enterprise-scale React architecture, advanced TypeScript patterns, and component design principles. When not coding, he contributes to open-source projects and mentors aspiring developers.",
-    "headshotPath": "/assets/headshot.jpg",
+    "shortBio": "Artsiom Marozau is a Software Engineering Team Leader and Delivery Manager at EPAM Systems with 12 years of experience. He leads engineering teams, drives AI integration, and speaks about frontend architecture and developer experience.",
+    "longBio": "Artsiom Marozau is a Software Engineering Team Leader and Delivery Manager at EPAM Systems, where he has spent over 12 years growing from engineer to leader of 55+ people. Since 2020, Artsiom has managed and scaled engineering teams across enterprise products in advertising, logistics, and HR domains. He is focused on AI-powered workflows, delivery excellence, and engineering culture. An active speaker and trainer, Artsiom has conducted 30+ technical interviews, trained 40+ candidates through R&D programs, and spoken at conferences on React architecture, TypeScript patterns, and component design.",
+    "headshotPath": "/assets/headshot.png",
     "topics": [
-      "Frontend Architecture",
+      "AI Integration in Development Workflows",
+      "Frontend Architecture at Scale",
+      "Engineering Team Leadership",
       "React Performance",
       "TypeScript Patterns",
-      "Component Design",
-      "Developer Experience",
-      "Micro-Frontends"
+      "Developer Experience"
     ]
   }
 }

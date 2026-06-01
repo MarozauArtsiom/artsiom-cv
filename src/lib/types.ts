@@ -2,7 +2,6 @@ export interface PersonalInfo {
   name: string;
   title: string;
   summary: string;
-  email: string;
   linkedin: string;
   github: string;
   cvPdfPath: string;
@@ -17,22 +16,28 @@ export interface Experience {
   achievements: string[];
 }
 
+export type RelatedLinkType = "presentation" | "article" | "link";
+
 export interface RelatedLink {
   label: string;
   url: string;
+  type?: RelatedLinkType;
 }
 
 export interface Speech {
   id: string;
   title: string;
   event: string;
+  eventLink?: string;
   date: string;
   description: string;
   slidesPath?: string;
   relatedLinks?: RelatedLink[];
+  labels?: string[];
 }
 
 export interface Article {
+  id: string;
   title: string;
   summary: string;
   date: string;

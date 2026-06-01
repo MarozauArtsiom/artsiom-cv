@@ -69,7 +69,6 @@ export default function Footer() {
           >
             LinkedIn
           </FooterLink>
-          <FooterLink href={`mailto:${personal.email}`}>Email</FooterLink>
         </Links>
       </FooterInner>
     </StyledFooter>

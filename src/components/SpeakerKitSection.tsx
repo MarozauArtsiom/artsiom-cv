@@ -207,9 +207,11 @@ export default function SpeakerKitSection() {
       <Section>
         <SectionLabel>Book Me</SectionLabel>
         <ContactNote>
-          Interested in having me speak at your event? Reach out at{" "}
-          <a href={`mailto:${personal.email}`}>{personal.email}</a> with details
-          about your event, audience, and preferred topics.
+          Interested in having me speak at your event? Reach out via{" "}
+          <a href={personal.linkedin} target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>{" "}
+          with details about your event, audience, and preferred topics.
         </ContactNote>
       </Section>
     </PageWrapper>
